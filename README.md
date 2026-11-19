@@ -8,7 +8,7 @@
 <p align="center">⌨️ </p>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,ts,html,css,bootstrap,django,express,firebase,flask,git,github,githubactions,heroku,mongodb,nextjs,npm,postgres,react,sqlite,supabase&perline=10" />
+    <img src="https://skillicons.dev/icons?i=js,ts,html,css,py,bootstrap,django,express,firebase,flask,nodejs,git,github,githubactions,heroku,mongodb,nextjs,npm,postgres,react,sqlite,supabase&perline=10" />
   </a>
 </p>
 
