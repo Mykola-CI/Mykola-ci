@@ -17,7 +17,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/mykola-kuievda-team5-digital"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://team5.dev"><img src="https://img.shields.io/badge/Portfolio-Site-grey?style=flat" alt="Portfolio"></a>
+  <a href="https://team5.dev"><img src="https://img.shields.io/badge/Team5_Digital-Site-red?style=flat" alt="Portfolio"></a>
   <a href="https://github.com/Mykola-CI"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
