@@ -16,10 +16,9 @@
 <hr>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://instagram.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://your-site.com"><img src="https://img.shields.io/badge/Portfolio-Site-grey?style=flat" alt="Portfolio"></a>
-  <a href="https://github.com/YOUR_USER"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/mykola-kuievda-team5-digital"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://team5.dev"><img src="https://img.shields.io/badge/Portfolio-Site-grey?style=flat" alt="Portfolio"></a>
+  <a href="https://github.com/Mykola-CI"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 <!--
